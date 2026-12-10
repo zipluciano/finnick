@@ -3,7 +3,7 @@ module github.com/zipluciano/finnick
 go 1.26.5
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/getsops/sops/v3 v3.13.3
 	gopkg.in/yaml.v3 v3.0.1
 )
